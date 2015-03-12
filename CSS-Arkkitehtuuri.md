@@ -1,4 +1,3 @@
-# CSS-arkkitehtuuri:
 Alla lyhyesti css-arkkitehtuurista, osoitteesta https://smacss.com löytyy lisäinfoa.
 
 CSS-tiedostot jaetaan kansioihin niiden toiminnallisuuden mukaan. Tarkoitus on pitää css-koodi mahdollisimman *modulaarisena ja ylläpidettävänä.*
